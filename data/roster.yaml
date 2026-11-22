@@ -230,6 +230,20 @@ transactions:
     again: this wire moves fast. Price's Q status is now uncovered; Corum/White
     are the internal fallbacks if he sits.
 results:
+- week: 10
+  opponent: '#TheMoneyTeam (Chris Evans)'
+  score_for: 162.24
+  score_against: 139.32
+  result: W - 7-3. Season-high score.
+  box: >
+    Purdy 33.66 (389, 3 TD in the 46-40 win at DAL), Lawrence 29.28 (352,
+    3 TD), DEEBO 24.4 (3-31 plus a rushing TD, two total TDs in his first
+    game back), Cook 23.2 (157 + TD), Corum 20.9 (100 + TD), Price 11.4,
+    Bills DST 10.0. Josh started Deebo against my rule-3 advice to sit him
+    for Coker in his first game back, and Deebo was the third-highest scorer
+    on the roster - the rule does not fit a player who gets designed touches
+    as a rusher. Dead spots: Bernard 1.0 (zero catches at CIN), Warren 1.4
+    (2 catches for 1 yard). Beat Gibbs's 42.7.
 - week: 9
   opponent: Da LockDownGoon (Thoran Tyner, the 1 seed, now 8-1)
   score_for: 128.66
