@@ -58,6 +58,22 @@ transactions:
   why: 'CLEARED 9/16 (submitted 9/15, priority 2). Titans scored -1.0 vs the Jets;
     SF held the Rams to 7 and hosts Miami in the week''s best defensive spot. Second
     DST stream in two weeks - the slot is a weekly rental as planned.'
+- date: '2026-11-18'
+  type: roster_drift
+  add:
+  - {pos: RB, team: TB, player: Kenneth Gainwell}
+  - {pos: TE, team: WSH, player: Chig Okonkwo}
+  - {pos: WR, team: LAC, player: Ladd McConkey}
+  drop:
+  - {pos: WR, team: PIT, player: Germie Bernard}
+  - {pos: RB, team: NYJ, player: Braelon Allen}
+  - {pos: TE, team: NE, player: Hunter Henry}
+  why: >
+    INFERRED FROM THE 11/22 GAME-DAY SCREENS (Josh made these between W10
+    and W11; dates and pairings approximate). Etienne was activated from IR
+    in W10 and now holds an active spot. Allen lost the lead role when Hall
+    returned; Bernard's share was at risk with Pittman due back. Roster is
+    still at two QBs and two D/STs.
 - date: '2026-11-14'
   type: free_agent_swap
   add: {pos: WR, team: SF, player: Deebo Samuel, bye: 8}
