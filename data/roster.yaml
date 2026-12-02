@@ -58,6 +58,17 @@ transactions:
   why: 'CLEARED 9/16 (submitted 9/15, priority 2). Titans scored -1.0 vs the Jets;
     SF held the Rams to 7 and hosts Miami in the week''s best defensive spot. Second
     DST stream in two weeks - the slot is a weekly rental as planned.'
+- date: '2026-11-25'
+  type: roster_drift
+  add:
+  - {pos: WR, team: CLE, player: KC Concepcion}
+  drop:
+  - {pos: RB, team: WSH, player: Rachaad White}
+  why: >
+    INFERRED FROM THE 12/2 SCREENS (date approximate). Concepcion returns -
+    the original R13 pick, dropped 9/16 - now running a route on 44 of 49
+    Cleveland dropbacks with a team-high 8 targets in W12. White lost the
+    Washington backfield to a heel injury and Croskey-Merritt's return.
 - date: '2026-11-18'
   type: roster_drift
   add:
@@ -230,6 +241,18 @@ transactions:
     again: this wire moves fast. Price's Q status is now uncovered; Corum/White
     are the internal fallbacks if he sits.
 results:
+- week: 12
+  opponent: Jag FLu (Justin Ray, 3-9)
+  score_for: 138.02
+  score_against: 96.34
+  result: W - 8-4, 3 seed in the projected bracket (vs 6 seed Belt Boyz).
+  box: >
+    Corum 30.5 (32 carries, 184 yards and a TD vs GB - the most carries by
+    any back this season), Cook 22.0 (117 + TD), Lawrence 18.92. Soft spots:
+    Gainwell 4.3 in the flex, McConkey 4.8 (2-38). PURDY MISSED THE GAME with
+    a mid-ankle sprain (Mac Jones started for SF), so the superflex ran
+    without a QB - the two-QB roster finally cost a slot. WEEK 11 was a loss
+    to Olave (7-4 at that point); score not captured.
 - week: 10
   opponent: '#TheMoneyTeam (Chris Evans)'
   score_for: 162.24
