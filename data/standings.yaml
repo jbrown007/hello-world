@@ -2,6 +2,25 @@
 # Captured from Josh's screenshots; newest first. Manager real names came
 # with this capture - the first time the room's humans have been visible.
 snapshots:
+- through_week: 13
+  captured: '2026-12-08'
+  rows:
+  - {rank: 1, team: Da LockDownGoon, manager: Thoran Tyner, record: 11-2, status: clinched first-round bye}
+  - {rank: 2, team: Griddy Committee, manager: Freddy Young, record: 9-4, status: clinched playoffs}
+  - {rank: 2, team: Just call me CHAMP, manager: Jazmond Burks, record: 9-4, status: clinched playoffs}
+  - {rank: 4, team: Crushing Dreams, manager: Josh Brown, record: 8-5, status: clinched playoffs}
+  - {rank: 4, team: Belt Boyz, manager: cedric brown +co, record: 8-5, status: clinched playoffs}
+  - {rank: 6, team: Olave when you call, manager: Josh Jeffrey, record: 7-6, status: clinched playoffs}
+  - {rank: 7, team: '#TheMoneyTeam', manager: Chris Evans, record: 6-7, status: eliminated}
+  - {rank: 8, team: 4 Time 13, manager: Bobby Brooks, record: 5-8, status: eliminated}
+  - {rank: 8, team: Shaun DeNiro, manager: Shaun Miller, record: 5-8, status: eliminated}
+  - {rank: 8, team: Easy money, manager: A. Bradley +co, record: 5-8, status: eliminated}
+  - {rank: 11, team: Jag FLu, manager: Justin Ray, record: 3-10, status: eliminated}
+  - {rank: 12, team: Trey Action Fake, manager: Trey Gorman, record: 2-11, status: eliminated}
+  notes: >
+    PLAYOFFS CLINCHED. All six spots are set going into W14; only seeding
+    and the second first-round bye remain. Josh is one game behind Griddy and
+    CHAMP for the 2 seed. Projected round one: 4 Josh vs 5 Belt Boyz.
 - through_week: 12
   captured: '2026-12-02'
   rows:

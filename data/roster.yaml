@@ -58,6 +58,20 @@ transactions:
   why: 'CLEARED 9/16 (submitted 9/15, priority 2). Titans scored -1.0 vs the Jets;
     SF held the Rams to 7 and hosts Miami in the week''s best defensive spot. Second
     DST stream in two weeks - the slot is a weekly rental as planned.'
+- date: '2026-12-01'
+  type: roster_drift
+  add:
+  - {pos: WR, team: PHI, player: Makai Lemon}
+  - {pos: RB, team: TB, player: Sean Tucker}
+  - {pos: RB, team: SEA, player: Emanuel Wilson}
+  drop:
+  - {pos: RB, team: SEA, player: Jadarian Price}
+  - {pos: RB, team: TB, player: Kenneth Gainwell}
+  - {pos: WR, team: NYJ, player: Adonai Mitchell}
+  why: >
+    INFERRED FROM THE 12/8 ROSTER SCREENS (dates and pairings approximate).
+    Price, the R7 draft pick, is off the roster; Lemon (original R10 pick)
+    is back. Still only two QBs and still carrying the 49ers D/ST.
 - date: '2026-11-25'
   type: roster_drift
   add:
@@ -251,9 +265,7 @@ results:
     Everything else came in under projection: Cook 14.8, Etienne 14.4 (118
     yards), Corum 13.5 at KC, Lawrence 12.56 (3 INT at CHI), Bills DST 5.0,
     Lemon 3.6, Fairbairn 3.0, Okonkwo 2.2, Coker 1.5. Opponent got 34.4 from
-    Jefferson (13-219) and 27.5 from Charbonnet. ROSTER NOTE: Makai Lemon is
-    back on the roster (original R10 pick, dropped 9/30); add/drop not yet
-    logged.
+    Jefferson (13-219) and 27.5 from Charbonnet.
 - week: 12
   opponent: Jag FLu (Justin Ray, 3-9)
   score_for: 138.02
