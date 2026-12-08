@@ -241,6 +241,19 @@ transactions:
     again: this wire moves fast. Price's Q status is now uncovered; Corum/White
     are the internal fallbacks if he sits.
 results:
+- week: 13
+  opponent: 4 Time 13 (Bobby Brooks, 5-8)
+  score_for: 102.88
+  score_against: 152.34
+  result: L - 8-5. Heading into W14, the final regular-season week.
+  box: >
+    Purdy played through the ankle and scored 32.32 (308, 4 TD at NYG).
+    Everything else came in under projection: Cook 14.8, Etienne 14.4 (118
+    yards), Corum 13.5 at KC, Lawrence 12.56 (3 INT at CHI), Bills DST 5.0,
+    Lemon 3.6, Fairbairn 3.0, Okonkwo 2.2, Coker 1.5. Opponent got 34.4 from
+    Jefferson (13-219) and 27.5 from Charbonnet. ROSTER NOTE: Makai Lemon is
+    back on the roster (original R10 pick, dropped 9/30); add/drop not yet
+    logged.
 - week: 12
   opponent: Jag FLu (Justin Ray, 3-9)
   score_for: 138.02
